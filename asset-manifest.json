@@ -327,398 +327,398 @@
       ]
     },
     {
-      "source": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio.png",
-      "avif": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio.avif",
+      "source": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2.webp",
+      "avif": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-160w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-240w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-336w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-480w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-600w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-720w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-960w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau.png",
-      "avif": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau.avif",
+      "source": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2.webp",
+      "avif": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-160w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-240w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-336w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-480w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-600w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-720w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-960w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox.png",
-      "avif": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox.avif",
+      "source": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2.webp",
+      "avif": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-160w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-240w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-336w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-480w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-600w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-720w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-960w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce.png",
-      "avif": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce.avif",
+      "source": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2.webp",
+      "avif": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-160w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-240w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-336w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-480w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-600w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-720w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-960w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext.png",
-      "avif": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext.avif",
+      "source": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2.webp",
+      "avif": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-160w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-240w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-336w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-480w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-600w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-720w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-960w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output.png",
-      "avif": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output.avif",
+      "source": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2.webp",
+      "avif": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-160w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-240w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-336w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-480w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-600w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-720w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-960w.avif"
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev.webp",
-      "avif": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev.avif",
+      "source": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2.webp",
+      "avif": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-160w.avif"
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-240w.avif"
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-336w.avif"
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-480w.avif"
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-600w.avif"
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-720w.avif"
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-960w.avif"
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev.webp",
-      "avif": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev.avif",
+      "source": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2.webp",
+      "avif": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-160w.avif"
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-240w.avif"
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-336w.avif"
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-480w.avif"
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-600w.avif"
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-720w.avif"
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-960w.avif"
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026.webp",
-      "avif": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026.avif",
+      "source": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2.webp",
+      "avif": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-160w.avif"
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-240w.avif"
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-336w.avif"
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-480w.avif"
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-600w.avif"
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-720w.avif"
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-960w.avif"
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control.webp",
-      "avif": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control.avif",
+      "source": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2.webp",
+      "avif": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-160w.avif"
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-240w.avif"
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-336w.avif"
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-480w.avif"
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-600w.avif"
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-720w.avif"
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-960w.avif"
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2-960w.avif"
         }
       ]
     },
     {
-      "source": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev.webp",
-      "avif": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev.avif",
+      "source": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2.webp",
+      "avif": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2.avif",
       "width": 1200,
       "height": 675,
       "variants": [
         {
           "width": 160,
-          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-160w.avif"
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2-160w.avif"
         },
         {
           "width": 240,
-          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-240w.avif"
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2-240w.avif"
         },
         {
           "width": 336,
-          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-336w.avif"
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2-336w.avif"
         },
         {
           "width": 480,
-          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-480w.avif"
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2-480w.avif"
         },
         {
           "width": 600,
-          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-600w.avif"
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2-600w.avif"
         },
         {
           "width": 720,
-          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-720w.avif"
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2-720w.avif"
         },
         {
           "width": 960,
-          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-960w.avif"
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2-960w.avif"
         }
       ]
     }
