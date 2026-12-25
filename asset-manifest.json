@@ -4,6 +4,7 @@
   "assets": [
     {
       "source": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox.jpg",
+      "sourceHash": "6b19c32fbf77c1fd951fe50a1de5b9d51eab86c78dd59a263e7fbb4941331adf",
       "avif": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox.avif",
       "width": 1200,
       "height": 675,
@@ -40,6 +41,7 @@
     },
     {
       "source": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026.jpg",
+      "sourceHash": "1ad64d8884921fa4c2cf0587774923793cdfad7a07f7f18b8791ad240e76ecc8",
       "avif": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026.avif",
       "width": 1200,
       "height": 675,
@@ -76,6 +78,7 @@
     },
     {
       "source": "/mengenal-roblox/03-genre-dan-game-populer-roblox.jpg",
+      "sourceHash": "d2916d45908b70acaad9d279abc6903d9e4ba3a63e48dd817ad4b222630eb8b1",
       "avif": "/mengenal-roblox/03-genre-dan-game-populer-roblox.avif",
       "width": 1200,
       "height": 675,
@@ -112,6 +115,7 @@
     },
     {
       "source": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau.jpg",
+      "sourceHash": "a30beeaf348640cd08b9e27951069d843b047de6a276db380de10f8d092a10e4",
       "avif": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau.avif",
       "width": 1200,
       "height": 675,
@@ -148,6 +152,7 @@
     },
     {
       "source": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox.jpg",
+      "sourceHash": "7ed22f4974935bf7d70ed68af9b781c4ba074716da5eca685fd1211a1cb22b18",
       "avif": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox.avif",
       "width": 1200,
       "height": 675,
@@ -184,6 +189,7 @@
     },
     {
       "source": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.png",
+      "sourceHash": "384c79cbee49088793e40a3dd92189b4e080c1214594b3e66a74f0ed53b13650",
       "avif": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.avif",
       "width": 1200,
       "height": 675,
@@ -220,6 +226,7 @@
     },
     {
       "source": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio.png",
+      "sourceHash": "b7f49bdf89dd2aef15faaebb9ad9804c6c0da7d02376adddedd31ed986771881",
       "avif": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio.avif",
       "width": 1200,
       "height": 675,
@@ -256,6 +263,7 @@
     },
     {
       "source": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox.png",
+      "sourceHash": "b53e3e86abebffab70d759357b1ea80a08648069cd6fb1e0f613102ad4a384e7",
       "avif": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox.avif",
       "width": 1200,
       "height": 675,
@@ -292,6 +300,7 @@
     },
     {
       "source": "/unrealmind/apa-itu-roblox/roblox-studio-luau.png",
+      "sourceHash": "40d6548c3d2de4da0786cd223b833d9dc9ebba7fa0b5f5a8f4af848083c2caf6",
       "avif": "/unrealmind/apa-itu-roblox/roblox-studio-luau.avif",
       "width": 1200,
       "height": 675,
@@ -328,6 +337,7 @@
     },
     {
       "source": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2.webp",
+      "sourceHash": "d269cb0e0fc7573434712847f26bc7ffe899c5800ac794b424b80fa68ec01064",
       "avif": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2.avif",
       "width": 1200,
       "height": 675,
@@ -364,6 +374,7 @@
     },
     {
       "source": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2.webp",
+      "sourceHash": "058ee54cc7048bb9c407653b71405e70231a41e0a0208507ab9b3a1ea51b1d75",
       "avif": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-v2.avif",
       "width": 1200,
       "height": 675,
@@ -400,6 +411,7 @@
     },
     {
       "source": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2.webp",
+      "sourceHash": "ce926ccc9b51b4a7217df28b35da86702418ffcb5646a875c35bdd010e20f9df",
       "avif": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-v2.avif",
       "width": 1200,
       "height": 675,
@@ -436,6 +448,7 @@
     },
     {
       "source": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2.webp",
+      "sourceHash": "a958250507d34978e713a00508c53867340cae12cdd6fcc52e6e3075ef3274e4",
       "avif": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-v2.avif",
       "width": 1200,
       "height": 675,
@@ -472,6 +485,7 @@
     },
     {
       "source": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2.webp",
+      "sourceHash": "292c7e9d8dabac2443289431575e0c7a0452d53a19d162086eac3a9cb05fda5b",
       "avif": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-v2.avif",
       "width": 1200,
       "height": 675,
@@ -508,6 +522,7 @@
     },
     {
       "source": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2.webp",
+      "sourceHash": "ab124564577d5ac9c5af77b65112b5fefe580b7bb6a6504867b4a7419267861b",
       "avif": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-v2.avif",
       "width": 1200,
       "height": 675,
@@ -544,6 +559,7 @@
     },
     {
       "source": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.webp",
+      "sourceHash": "677978f84564d946587da1df11990727b0512836b17d9f28b5e51815de030823",
       "avif": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.avif",
       "width": 1200,
       "height": 675,
@@ -580,6 +596,7 @@
     },
     {
       "source": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox.webp",
+      "sourceHash": "b0fc133ba860949b3e211601620cfd8b709bcd9054e1581c1126a218a1b013d4",
       "avif": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox.avif",
       "width": 1200,
       "height": 675,
@@ -616,6 +633,7 @@
     },
     {
       "source": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction.webp",
+      "sourceHash": "1090ffcf8d06cf4f06317bac0974867d0aa653481cb2f76574f8e9c948448d79",
       "avif": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction.avif",
       "width": 1200,
       "height": 675,
@@ -652,6 +670,7 @@
     },
     {
       "source": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit.webp",
+      "sourceHash": "6ba6978ef58dbfe9fe61ae37bc0ec75bd3c5620e79b4002d3d5b886e5679e52f",
       "avif": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit.avif",
       "width": 1200,
       "height": 675,
@@ -688,6 +707,7 @@
     },
     {
       "source": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority.webp",
+      "sourceHash": "00266ea62e86818b996b9bc6160d15e9226a1482ef427382ca5ed1e4b4030bbd",
       "avif": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority.avif",
       "width": 1200,
       "height": 675,
@@ -724,6 +744,7 @@
     },
     {
       "source": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2.webp",
+      "sourceHash": "9f865a84c4cf224ade12a693a0e10af8a9c785fe2000ff345e78714e3ebb49e2",
       "avif": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2.avif",
       "width": 1200,
       "height": 675,
@@ -760,6 +781,7 @@
     },
     {
       "source": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2.webp",
+      "sourceHash": "78048c421705ee6be6b78f3f7f1db58bd5d10adace6981370bbe7df6a1c6a6a8",
       "avif": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-v2.avif",
       "width": 1200,
       "height": 675,
@@ -796,6 +818,7 @@
     },
     {
       "source": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2.webp",
+      "sourceHash": "5ea276b7c9bf3c94d4b016025544e17fac037133afbbdbe7a41a269be9ba9a04",
       "avif": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-v2.avif",
       "width": 1200,
       "height": 675,
@@ -832,6 +855,7 @@
     },
     {
       "source": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2.webp",
+      "sourceHash": "d8f15e8395c83beb584cd7bf510a543a1562b3fb19d512e5edabdf640ca8ba82",
       "avif": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-v2.avif",
       "width": 1200,
       "height": 675,
@@ -868,6 +892,7 @@
     },
     {
       "source": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2.webp",
+      "sourceHash": "8f647c712d74a6a3fcee83c5de5457f6bfd16b046e94137d6c26048612efaf31",
       "avif": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-v2.avif",
       "width": 1200,
       "height": 675,
