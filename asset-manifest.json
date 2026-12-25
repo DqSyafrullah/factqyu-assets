@@ -541,6 +541,186 @@
           "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-960w.avif"
         }
       ]
+    },
+    {
+      "source": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev.webp",
+      "avif": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev.webp",
+      "avif": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tools-game-dev/02-pipeline-produksi-game-dev-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026.webp",
+      "avif": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tools-game-dev/03-perbandingan-game-engine-2026-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control.webp",
+      "avif": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tools-game-dev/04-ekosistem-aset-audio-version-control-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev.webp",
+      "avif": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tools-game-dev/05-panduan-memilih-stack-game-dev-960w.avif"
+        }
+      ]
     }
   ]
 }
