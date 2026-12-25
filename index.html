@@ -5,27 +5,149 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#071923">
-  <title>UnrealMind CDN</title>
+  <title>Aset Media UnrealMind.dev</title>
   <style>
-    :root{color-scheme:dark;font-family:system-ui,sans-serif;background:#071923;color:#f7f8fa}
-    body{box-sizing:border-box;max-width:760px;margin:0 auto;padding:3rem 1.25rem}
-    main{padding:2rem;border:1px solid #30414a;border-radius:1.25rem;background:#172a35}
-    h1{margin-top:0;font-size:clamp(1.8rem,5vw,2.6rem)}
-    p{color:#bac6cd;line-height:1.65}
-    a{color:#ff754b}
-    li{margin:.8rem 0;overflow-wrap:anywhere}
+    :root {
+      color-scheme: dark;
+      --bg: #071923;
+      --surface: #122631;
+      --surface-soft: #172f3d;
+      --border: #2a3f4b;
+      --text: #f7f8fa;
+      --muted: #b8c5cc;
+      --accent: #ff754b;
+      --accent-hover: #ff8a65;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top, #102a38 0%, var(--bg) 62%);
+      color: var(--text);
+    }
+    main {
+      width: 100%;
+      max-width: 560px;
+      padding: 2.25rem 2rem;
+      border: 1px solid var(--border);
+      border-radius: 1.25rem;
+      background: var(--surface);
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+      text-align: center;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.85rem;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 117, 75, 0.35);
+      background: rgba(255, 117, 75, 0.1);
+      color: var(--accent);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .icon-wrap {
+      width: 56px;
+      height: 56px;
+      margin: 1.25rem auto 1rem;
+      border-radius: 1rem;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 0.75rem;
+      font-size: clamp(1.5rem, 4vw, 2rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    p {
+      margin: 0 auto 1.5rem;
+      max-width: 44ch;
+      color: var(--muted);
+      font-size: 0.98rem;
+      line-height: 1.65;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.45rem;
+      border-radius: 0.8rem;
+      background: var(--accent);
+      color: #09141b;
+      font-weight: 700;
+      font-size: 0.96rem;
+      text-decoration: none;
+      transition: background 0.18s ease, transform 0.18s ease;
+    }
+    .cta:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+    .links {
+      margin-top: 1.25rem;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.6rem 1.15rem;
+      font-size: 0.88rem;
+    }
+    .links a {
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .links a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    footer {
+      margin-top: 1.75rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      color: #8295a0;
+      font-size: 0.8rem;
+    }
   </style>
 </head>
 <body>
   <main>
-    <h1>UnrealMind CDN</h1>
-    <p>Aset gambar publik untuk artikel dan halaman UnrealMind.</p>
-    <ul>
-      <li><a href="/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.png">Thumbnail: Apa Itu Roblox?</a></li>
-      <li><a href="/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio.png">Ekosistem Roblox</a></li>
-      <li><a href="/unrealmind/apa-itu-roblox/roblox-studio-luau.png">Roblox Studio dan Luau</a></li>
-      <li><a href="/unrealmind/apa-itu-roblox/keamanan-akun-roblox.png">Keamanan akun Roblox</a></li>
-    </ul>
+    <div class="badge">UnrealMind CDN</div>
+    <div class="icon-wrap" aria-hidden="true">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3l7 3v5c0 4.9-3 8.8-7 10-4-1.2-7-5.1-7-10V6l7-3z"></path>
+        <path d="M9.5 12.2l1.8 1.8 3.6-3.8"></path>
+      </svg>
+    </div>
+    <h1>Aset Media UnrealMind.dev</h1>
+    <p>
+      Halaman ini merupakan server aset media resmi milik <strong>UnrealMind.dev</strong> dan dilindungi dari akses langsung.
+      Silakan kunjungi halaman utama UnrealMind.dev untuk membaca artikel, panduan, dan menggunakan berbagai tools.
+    </p>
+    <a class="cta" href="https://unrealmind.dev/">
+      Kunjungi Halaman Utama UnrealMind.dev
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12h14"></path>
+        <path d="M13 6l6 6-6 6"></path>
+      </svg>
+    </a>
+    <nav class="links" aria-label="Tautan UnrealMind">
+      <a href="https://unrealmind.dev/guides/">Guides</a>
+      <a href="https://unrealmind.dev/tools/">Tools</a>
+      <a href="https://unrealmind.dev/project/">Project</a>
+      <a href="https://unrealmind.dev/community/">Community</a>
+    </nav>
+    <footer>&copy; 2026 UnrealMind &middot; Beyond what you see</footer>
   </main>
 </body>
 </html>

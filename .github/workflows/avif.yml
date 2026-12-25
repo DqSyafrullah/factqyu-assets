@@ -1,6 +1,12 @@
 name: Generate and publish AVIF image variants
 
 on:
+  workflow_dispatch:
+    inputs:
+      force_rebuild:
+        description: 'Force re-encoding all AVIF variants'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -27,6 +33,8 @@ jobs:
     steps:
       - name: Check out CDN assets
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -37,17 +45,44 @@ jobs:
         run: npm install --no-save --no-package-lock
 
       - name: Convert raster images
+        env:
+          FORCE_AVIF_REBUILD: ${{ inputs.force_rebuild && '1' || '0' }}
         run: npm run images:avif
 
       - name: Commit generated AVIF files
+        env:
+          FORCE_AVIF_REBUILD: ${{ inputs.force_rebuild && '1' || '0' }}
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          find . -type f -name '*.avif' -not -path './.git/*' -print0 | xargs -0 -r git add -A --
-          git add -A -- asset-manifest.json
-          if git diff --cached --quiet; then
-            echo "AVIF variants are already up to date."
-          else
+
+          stage_and_commit() {
+            find . -type f -name '*.avif' -not -path './.git/*' -print0 | xargs -0 -r git add -A --
+            git add -A -- asset-manifest.json
+            if git diff --cached --quiet; then
+              echo "AVIF variants are already up to date."
+              return 1
+            fi
             git commit -m "Generate AVIF image variants"
-            git push
+            return 0
+          }
+
+          if ! stage_and_commit; then
+            exit 0
           fi
+
+          for attempt in 1 2 3; do
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt} rejected; syncing latest main and refreshing AVIF outputs..."
+            git fetch origin main
+            git reset --hard origin/main
+            npm run images:avif
+            if ! stage_and_commit; then
+              exit 0
+            fi
+            sleep 2
+          done
+          exit 1
