@@ -543,6 +543,186 @@
       ]
     },
     {
+      "source": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.webp",
+      "avif": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox.webp",
+      "avif": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/client-server-remoteevent-roblox/02-batas-client-server-wadah-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction.webp",
+      "avif": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/client-server-remoteevent-roblox/03-perbandingan-remoteevent-unreliable-remotefunction-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit.webp",
+      "avif": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/client-server-remoteevent-roblox/04-alur-validasi-server-anti-exploit-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority.webp",
+      "avif": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2.webp",
       "avif": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2.avif",
       "width": 1200,
