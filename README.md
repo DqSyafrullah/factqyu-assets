@@ -7,6 +7,7 @@ Aset gambar publik untuk artikel Factqyu App dan UnrealMind. Setiap gambar raste
 - `mengenal-roblox/` — lima gambar JPG untuk artikel *Apa Itu Game Roblox? Sejarah, Cara Main, dan Ekosistemnya*.
 - `unrealmind/apa-itu-roblox/` — empat gambar PNG untuk artikel UnrealMind *Apa Itu Roblox? Pengertian, Cara Kerja, dan Roblox Studio*.
 - `unrealmind/belajar-lua-roblox/` — gambar untuk artikel *Belajar Dasar Pemrograman Lua di Roblox Studio (Luau)*.
+- `unrealmind/tools-game-dev/` — lima gambar WebP untuk artikel *Tools Game Dev Terbaik untuk Membuat Game dari Nol*.
 
 ## URL CDN UnrealMind
 
