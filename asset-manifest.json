@@ -1,0 +1,546 @@
+{
+  "site": "UnrealMind",
+  "baseUrl": "https://cdn.unrealmind.dev",
+  "assets": [
+    {
+      "source": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox.jpg",
+      "avif": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026.jpg",
+      "avif": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/mengenal-roblox/02-evolusi-sejarah-roblox-2004-2026-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/mengenal-roblox/03-genre-dan-game-populer-roblox.jpg",
+      "avif": "/mengenal-roblox/03-genre-dan-game-populer-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/mengenal-roblox/03-genre-dan-game-populer-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/mengenal-roblox/03-genre-dan-game-populer-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/mengenal-roblox/03-genre-dan-game-populer-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/mengenal-roblox/03-genre-dan-game-populer-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/mengenal-roblox/03-genre-dan-game-populer-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/mengenal-roblox/03-genre-dan-game-populer-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/mengenal-roblox/03-genre-dan-game-populer-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau.jpg",
+      "avif": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/mengenal-roblox/04-roblox-studio-dan-bahasa-luau-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox.jpg",
+      "avif": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.png",
+      "avif": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio.png",
+      "avif": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/apa-itu-roblox/ekosistem-roblox-client-studio-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox.png",
+      "avif": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/apa-itu-roblox/keamanan-akun-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/apa-itu-roblox/roblox-studio-luau.png",
+      "avif": "/unrealmind/apa-itu-roblox/roblox-studio-luau.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio.png",
+      "avif": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau.png",
+      "avif": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/belajar-lua-roblox/02-peta-tipe-data-luau-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox.png",
+      "avif": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/belajar-lua-roblox/03-arsitektur-client-server-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce.png",
+      "avif": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/belajar-lua-roblox/04-alur-event-touched-debounce-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext.png",
+      "avif": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/belajar-lua-roblox/05-perbandingan-script-runcontext-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output.png",
+      "avif": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/belajar-lua-roblox/06-siklus-debugging-error-output-960w.avif"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+name: Generate and publish AVIF image variants
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/*.png'
+      - '**/*.jpg'
+      - '**/*.jpeg'
+      - '**/*.webp'
+      - '**/*.tif'
+      - '**/*.tiff'
+      - 'scripts/convert-images-to-avif.mjs'
+      - 'package.json'
+      - '.github/workflows/avif.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avif-main
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out CDN assets
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install AVIF encoder
+        run: npm install --no-save --no-package-lock
+
+      - name: Convert raster images
+        run: npm run images:avif
+
+      - name: Commit generated AVIF files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          find . -type f -name '*.avif' -not -path './.git/*' -print0 | xargs -0 -r git add -A --
+          git add -A -- asset-manifest.json
+          if git diff --cached --quiet; then
+            echo "AVIF variants are already up to date."
+          else
+            git commit -m "Generate AVIF image variants"
+            git push
+          fi

@@ -1,0 +1,11 @@
+{
+  "name": "factqyu-assets",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images:avif": "node scripts/convert-images-to-avif.mjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5"
+  }
+}
