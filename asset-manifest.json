@@ -188,6 +188,191 @@
       ]
     },
     {
+      "source": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online.webp",
+      "sourceHash": "675f04b1dc9104db547472a92e65e991e87acba352762d758fd83799db2a8343",
+      "avif": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user.webp",
+      "sourceHash": "aaf96f055a1ab06bca62db73c59b430a5a2c7a005c0840ea15c6699111b8feda",
+      "avif": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/anti-cheat-game-online/02-arsitektur-ring-0-kernel-vs-ring-3-user-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online.webp",
+      "sourceHash": "1bfb701a9c28f41eb8dea77a3c5e1d1402f2896c733a1743560871b6cd6e1251",
+      "avif": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/anti-cheat-game-online/03-peta-5-jenis-exploit-game-online-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi.webp",
+      "sourceHash": "0f3aa0ddc9df30ae94004bda658ed950719226aa1bf3c020d7b8906889fec6e8",
+      "avif": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/anti-cheat-game-online/04-alur-authoritative-server-validasi-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard.webp",
+      "sourceHash": "72a208121400e38f5808660fc9b6d5899d913ed4fb5f613d49bd1390f97b1b1a",
+      "avif": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/anti-cheat-game-online/05-perbandingan-eac-battleye-vac-vanguard-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.png",
       "sourceHash": "384c79cbee49088793e40a3dd92189b4e080c1214594b3e66a74f0ed53b13650",
       "avif": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.avif",
@@ -739,6 +924,376 @@
         {
           "width": 960,
           "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev.webp",
+      "sourceHash": "681ab59c31fdcbc608271e9e6ada1aa0f43005c050efb149fb51080e617efba9",
+      "avif": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs.webp",
+      "sourceHash": "eb9436ac7849150e94c145ac839bbca0c30d532257c63f18737a91ce3518e76b",
+      "avif": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/git-lfs-game-dev/02-cara-kerja-pointer-git-lfs-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs.webp",
+      "sourceHash": "4d6a1fa774df16ff8bcfb801929eae40c333baa71972826a637020f2f15dc6bf",
+      "avif": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/git-lfs-game-dev/03-screenshot-situs-resmi-git-lfs-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim.webp",
+      "sourceHash": "2dea6d8cb70b69752a5eb5abc9e6217b9647437423ca40aa5d12426e0e7fd270",
+      "avif": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/git-lfs-game-dev/04-alur-file-locking-kolaborasi-tim-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026.webp",
+      "sourceHash": "32718853f2b847d3576cd81709c0dfc8f00a905185c7d2c9ad35189690ab80f5",
+      "avif": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers.webp",
+      "sourceHash": "ee74d986baee6a9aff6d116de5231825862f6187e0af9946395dcd5a610b2467",
+      "avif": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/http-security-headers/02-peta-6-http-security-headers.webp",
+      "sourceHash": "a38634ec56197609876bde5ceceb2f4df44c999d80212f5d41590f33bd0a08a9",
+      "avif": "/unrealmind/http-security-headers/02-peta-6-http-security-headers.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/http-security-headers/02-peta-6-http-security-headers-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/http-security-headers/02-peta-6-http-security-headers-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/http-security-headers/02-peta-6-http-security-headers-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/http-security-headers/02-peta-6-http-security-headers-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/http-security-headers/02-peta-6-http-security-headers-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/http-security-headers/02-peta-6-http-security-headers-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/http-security-headers/02-peta-6-http-security-headers-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind.webp",
+      "sourceHash": "cbdf7f3f7ea89c30a7159db18b95004cbbeb2186e8263eba5b9748981a3e8d82",
+      "avif": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/http-security-headers/03-screenshot-website-inspector-unrealmind-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only.webp",
+      "sourceHash": "0bcce98c738a3edf6f3b25c5580e1179448b8e74eb22901dcda8437f111a74ac",
+      "avif": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/http-security-headers/04-alur-migrasi-csp-report-only-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare.webp",
+      "sourceHash": "57af48b442f91cd380e6de981fa1bc6d241bae6fc24ef84c2437697f62ff4d0a",
+      "avif": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare-960w.avif"
         }
       ]
     },
