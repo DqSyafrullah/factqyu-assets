@@ -743,6 +743,14 @@
       ]
     },
     {
+      "source": "/unrealmind/brand/author-avatar.webp",
+      "sourceHash": "be6845a7720b1f870bca3d1c9da9d7993fe258903dd983c8907935903694d2a6",
+      "avif": "/unrealmind/brand/author-avatar.avif",
+      "width": 96,
+      "height": 96,
+      "variants": []
+    },
+    {
       "source": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.webp",
       "sourceHash": "677978f84564d946587da1df11990727b0512836b17d9f28b5e51815de030823",
       "avif": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.avif",
@@ -1479,6 +1487,117 @@
         {
           "width": 960,
           "path": "/unrealmind/http-security-headers/05-perbandingan-nginx-apache-cloudflare-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2.webp",
+      "sourceHash": "9b0d25bab879e1ad6eda3422fcfd73941339d79edd11c8a9f6010c6803a91886",
+      "avif": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2.webp",
+      "sourceHash": "4b6e291802153f2fb332f35f507fbb694687cd14dd1ce0cad98a99846b7300b2",
+      "avif": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-tiga-area-v2-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2.webp",
+      "sourceHash": "990df007fb3ae9b24a4d7f260dbdb982feb0bf5500d2745bd34989aa488a14b5",
+      "avif": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-960w.avif"
         }
       ]
     },
