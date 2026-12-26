@@ -1,2 +1,4 @@
+# CDN assets are public and must be fetchable by browsers and search crawlers.
+# The CDN landing page keeps its own noindex directive in index.html.
 User-agent: *
-Disallow: /
+Allow: /
