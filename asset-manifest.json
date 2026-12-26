@@ -928,6 +928,191 @@
       ]
     },
     {
+      "source": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio.webp",
+      "sourceHash": "1c5375f547cf048c7e3ce4130e9e40c4203ce49022f7677dfbd0a5fcf5dead4d",
+      "avif": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox.webp",
+      "sourceHash": "de9ba5f1d100d43a55b7f2b8a4cc2175d414d6fba50398d9c6920695409eef99",
+      "avif": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/datastore-roblox-studio/02-alur-siklus-hidup-data-pemain-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox.webp",
+      "sourceHash": "7e0f52e9ad0df98db7ba942df4f6869bd42f18f9259eb08c69220f0d6ae5bff5",
+      "avif": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/datastore-roblox-studio/03-perbandingan-setasync-vs-updateasync-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox.webp",
+      "sourceHash": "01c4a437cd9f0c072da8da3390ef2af569315474ef8e50424d3c7276aa63b1eb",
+      "avif": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/datastore-roblox-studio/04-session-locking-anti-duplikasi-item-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore.webp",
+      "sourceHash": "df69bf9438bfe194d2f0dad7274112f22c5ac85e6efb76ae931a4d6816277bb6",
+      "avif": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/datastore-roblox-studio/05-batas-kuota-error-retry-backoff-datastore-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev.webp",
       "sourceHash": "681ab59c31fdcbc608271e9e6ada1aa0f43005c050efb149fb51080e617efba9",
       "avif": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev.avif",
