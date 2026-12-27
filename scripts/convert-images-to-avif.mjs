@@ -9,6 +9,7 @@ const ignoredDirectories = new Set(['.git', '.github', 'node_modules', 'scripts'
 const responsiveWidths = [160, 240, 336, 480, 600, 720, 960];
 const forceRebuild = process.env.FORCE_AVIF_REBUILD === '1';
 const encodeEffort = 4;
+const socialThumbnailPattern = /(?:^|[-_])(?:thumbnail|thumb)(?:[-_.]|$)/i;
 
 const manifest = [];
 let converted = 0;
@@ -78,6 +79,25 @@ async function convertFile(source, previousBySource) {
     converted += 1;
   }
 
+  // AVIF remains the format used by the website. Share previews need a broadly
+  // supported JPEG, so generate a 1200x630 sidecar for editorial thumbnails only.
+  const socialOutput = socialThumbnailPattern.test(source.slice(source.lastIndexOf(sep) + 1))
+    ? `${stem}-social.jpg`
+    : null;
+  if (socialOutput) {
+    if (!sourceChanged && (await fileExistsNonEmpty(socialOutput))) {
+      skipped += 1;
+    } else {
+      await sharp(sourceBytes, { failOn: 'none' })
+        .rotate()
+        .resize(1200, 630, { fit: 'cover', position: 'attention' })
+        .toColourspace('srgb')
+        .jpeg({ quality: 86, mozjpeg: true, chromaSubsampling: '4:4:4' })
+        .toFile(socialOutput);
+      converted += 1;
+    }
+  }
+
   const variants = [];
   for (const width of responsiveWidths) {
     if (width >= metadata.width) continue;
@@ -98,6 +118,7 @@ async function convertFile(source, previousBySource) {
     source: sourceWebPath,
     sourceHash,
     avif: toWebPath(originalOutput),
+    ...(socialOutput ? { socialPreview: toWebPath(socialOutput) } : {}),
     width: metadata.width,
     height: metadata.height,
     variants,
@@ -130,3 +151,4 @@ await writeFile(
 console.log(
   `Generated ${converted} AVIF file(s), skipped ${skipped} up-to-date file(s) across ${manifest.length} source image(s).`
 );
+
