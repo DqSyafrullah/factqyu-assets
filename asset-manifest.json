@@ -6,6 +6,7 @@
       "source": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox.jpg",
       "sourceHash": "6b19c32fbf77c1fd951fe50a1de5b9d51eab86c78dd59a263e7fbb4941331adf",
       "avif": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox.avif",
+      "socialPreview": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -191,6 +192,7 @@
       "source": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online.webp",
       "sourceHash": "675f04b1dc9104db547472a92e65e991e87acba352762d758fd83799db2a8343",
       "avif": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online.avif",
+      "socialPreview": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -376,6 +378,7 @@
       "source": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.png",
       "sourceHash": "384c79cbee49088793e40a3dd92189b4e080c1214594b3e66a74f0ed53b13650",
       "avif": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.avif",
+      "socialPreview": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -524,6 +527,7 @@
       "source": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2.webp",
       "sourceHash": "d269cb0e0fc7573434712847f26bc7ffe899c5800ac794b424b80fa68ec01064",
       "avif": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2.avif",
+      "socialPreview": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -754,6 +758,7 @@
       "source": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.webp",
       "sourceHash": "677978f84564d946587da1df11990727b0512836b17d9f28b5e51815de030823",
       "avif": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.avif",
+      "socialPreview": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -939,6 +944,7 @@
       "source": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio.webp",
       "sourceHash": "1c5375f547cf048c7e3ce4130e9e40c4203ce49022f7677dfbd0a5fcf5dead4d",
       "avif": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio.avif",
+      "socialPreview": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -1124,6 +1130,7 @@
       "source": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev.webp",
       "sourceHash": "681ab59c31fdcbc608271e9e6ada1aa0f43005c050efb149fb51080e617efba9",
       "avif": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev.avif",
+      "socialPreview": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -1309,6 +1316,7 @@
       "source": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers.webp",
       "sourceHash": "ee74d986baee6a9aff6d116de5231825862f6187e0af9946395dcd5a610b2467",
       "avif": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers.avif",
+      "socialPreview": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -1494,6 +1502,7 @@
       "source": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2.webp",
       "sourceHash": "9b0d25bab879e1ad6eda3422fcfd73941339d79edd11c8a9f6010c6803a91886",
       "avif": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2.avif",
+      "socialPreview": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -1605,6 +1614,7 @@
       "source": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting.webp",
       "sourceHash": "fbb9ea67776065091a183ffa8885dc603c007271a44164c015ff42ba43e608d3",
       "avif": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting.avif",
+      "socialPreview": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
@@ -1753,6 +1763,7 @@
       "source": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2.webp",
       "sourceHash": "9f865a84c4cf224ade12a693a0e10af8a9c785fe2000ff345e78714e3ebb49e2",
       "avif": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2.avif",
+      "socialPreview": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social.jpg",
       "width": 1200,
       "height": 675,
       "variants": [
