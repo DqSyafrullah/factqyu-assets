@@ -58,7 +58,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           stage_and_commit() {
-            find . -type f -name '*.avif' -not -path './.git/*' -print0 | xargs -0 -r git add -A --
+            find . -type f \( -name '*.avif' -o -name '*-social.jpg' \) -not -path './.git/*' -print0 | xargs -0 -r git add -A --
             git add -A -- asset-manifest.json
             if git diff --cached --quiet; then
               echo "AVIF variants are already up to date."
@@ -86,3 +86,4 @@ jobs:
             sleep 2
           done
           exit 1
+
