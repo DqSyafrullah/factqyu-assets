@@ -3,6 +3,44 @@
   "baseUrl": "https://cdn.unrealmind.dev",
   "assets": [
     {
+      "source": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social.jpg",
+      "sourceHash": "d09da73f88da029325af1716a4ed4c69f13d244152fdca87de9a1e534fd22671",
+      "avif": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social.avif",
+      "socialPreview": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox.jpg",
       "sourceHash": "6b19c32fbf77c1fd951fe50a1de5b9d51eab86c78dd59a263e7fbb4941331adf",
       "avif": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox.avif",
@@ -185,6 +223,44 @@
         {
           "width": 960,
           "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social.jpg",
+      "sourceHash": "98b4f5afe6a7e01cf45af915278a306970f7c5964ff76f4e1596fb867d048c12",
+      "avif": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social.avif",
+      "socialPreview": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-960w.avif"
         }
       ]
     },
@@ -375,6 +451,44 @@
       ]
     },
     {
+      "source": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social.jpg",
+      "sourceHash": "8f6945ae84a3a618c7c997d675fd418b0e26b7a15f4acf15e7b3bd49853c1adf",
+      "avif": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social.avif",
+      "socialPreview": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.png",
       "sourceHash": "384c79cbee49088793e40a3dd92189b4e080c1214594b3e66a74f0ed53b13650",
       "avif": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail.avif",
@@ -520,6 +634,44 @@
         {
           "width": 960,
           "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social.jpg",
+      "sourceHash": "db5b1bcb29fda8b0ea2bf302cd33794f5714aae85edcfdf245ab7cf2bf0b2154",
+      "avif": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social.avif",
+      "socialPreview": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-960w.avif"
         }
       ]
     },
@@ -755,6 +907,44 @@
       "variants": []
     },
     {
+      "source": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social.jpg",
+      "sourceHash": "88c7cb6d929fc7b49fb34de7483ebad3232817a6aa7836de24b37fcf20d7ff62",
+      "avif": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social.avif",
+      "socialPreview": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.webp",
       "sourceHash": "677978f84564d946587da1df11990727b0512836b17d9f28b5e51815de030823",
       "avif": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox.avif",
@@ -937,6 +1127,44 @@
         {
           "width": 960,
           "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social.jpg",
+      "sourceHash": "9f57f1ff40613c3a68e84e3d469f2ebdaade2b4a876ae04617c6f44e2c970f5a",
+      "avif": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social.avif",
+      "socialPreview": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-960w.avif"
         }
       ]
     },
@@ -1127,6 +1355,44 @@
       ]
     },
     {
+      "source": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social.jpg",
+      "sourceHash": "0048d4f58e5692327cfeac067f55f11135e31c865dd4207538e5f95e38aff9ab",
+      "avif": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social.avif",
+      "socialPreview": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev.webp",
       "sourceHash": "681ab59c31fdcbc608271e9e6ada1aa0f43005c050efb149fb51080e617efba9",
       "avif": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev.avif",
@@ -1309,6 +1575,44 @@
         {
           "width": 960,
           "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social.jpg",
+      "sourceHash": "6b07bad16800f158c4c465f142740b3f87cbb7a7978b8cad2cd055d2ece2a684",
+      "avif": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social.avif",
+      "socialPreview": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-960w.avif"
         }
       ]
     },
@@ -1499,6 +1803,44 @@
       ]
     },
     {
+      "source": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social.jpg",
+      "sourceHash": "16dcd96a896e17e645cb1536e38bad17c7445332f6ec538a738af7c0c7d57a4b",
+      "avif": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social.avif",
+      "socialPreview": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2.webp",
       "sourceHash": "9b0d25bab879e1ad6eda3422fcfd73941339d79edd11c8a9f6010c6803a91886",
       "avif": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2.avif",
@@ -1607,6 +1949,44 @@
         {
           "width": 960,
           "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social.jpg",
+      "sourceHash": "708d8bc795e897e975fec42f9260fb75fa85f10e3bdefd884aa58d419a021a18",
+      "avif": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social.avif",
+      "socialPreview": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-960w.avif"
         }
       ]
     },
@@ -1756,6 +2136,229 @@
         {
           "width": 960,
           "path": "/unrealmind/perbedaan-domain-dan-hosting/04-pilih-layanan-hosting-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio.webp",
+      "sourceHash": "0dc0ce91abb70df88cdcd095e64a2b1ba4ee6afa2a72cd03a3e3737d244af853",
+      "avif": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio.avif",
+      "width": 1280,
+      "height": 770,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/roblox-studio-basics-1/antarmuka-panel-roblox-studio-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1.webp",
+      "sourceHash": "02c7dfe80d13e6125ed32462a6760901ac51edb7b552f5a058eb7b6eb0e9016b",
+      "avif": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/roblox-studio-basics-1/hero-roblox-studio-basics-1-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit.webp",
+      "sourceHash": "85a81d9a405642e717ed18e1853c68a4a3159be80801be4f76c387ef56dd8563",
+      "avif": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit.avif",
+      "width": 1280,
+      "height": 640,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/roblox-studio-basics-1/latihan-part-baseplate-edit-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio.webp",
+      "sourceHash": "dc19a12aadad1712b1d5996d497c4a2143c00783dd39875e4498887b0ea4f054",
+      "avif": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/roblox-studio-basics-1/navigasi-kamera-shortcut-studio-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate.webp",
+      "sourceHash": "2e55a3440c2759d1d755f15af0de6d5a0d8f1e277641572d2e8ac22c9ca30331",
+      "avif": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate.avif",
+      "width": 1280,
+      "height": 640,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social.jpg",
+      "sourceHash": "4fbc8a9b37f5ec520049d2f1d7a446d6ffbc82aab9ce0a1134f5be03a0196421",
+      "avif": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social.avif",
+      "socialPreview": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-960w.avif"
         }
       ]
     },
