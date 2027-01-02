@@ -3,6 +3,44 @@
   "baseUrl": "https://cdn.unrealmind.dev",
   "assets": [
     {
+      "source": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "00d00fecf5a49acceadf69109004bb498ce32bf4f85741611e1f4012c873eaf1",
+      "avif": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social.jpg",
       "sourceHash": "e3d52b87ee529055c4562646b6ae73fd3648b7ead8f822703f61d53e8d88764f",
       "avif": "/mengenal-roblox/01-thumbnail-mengenal-game-roblox-social-social-social-social-social-social.avif",
@@ -413,6 +451,44 @@
         {
           "width": 960,
           "path": "/mengenal-roblox/05-ekonomi-robux-dan-keamanan-roblox-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "efe9e97c6c3a43a67f8e6a16045563fc02427f14292500892659c7b57cfef274",
+      "avif": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/anti-cheat-game-online/01-thumbnail-anti-cheat-game-online-social-social-social-social-social-social-social-960w.avif"
         }
       ]
     },
@@ -831,6 +907,44 @@
       ]
     },
     {
+      "source": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "f20f2beeeedc7d3ff9156300489bf51ca1a7b2ce1071ea2c12b1f347b216dfbc",
+      "avif": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social.jpg",
       "sourceHash": "d544bb6f534c82e5d64239c9767f77de5b5342384e1a729ec275378087e6c5a8",
       "avif": "/unrealmind/apa-itu-roblox/apa-itu-roblox-thumbnail-social-social-social-social-social-social.avif",
@@ -1204,6 +1318,44 @@
         {
           "width": 960,
           "path": "/unrealmind/apa-itu-roblox/roblox-studio-luau-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "cea750a632226073ca7a3752270c014451184069bdc26c153dc8564d090ea70d",
+      "avif": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/belajar-lua-roblox/01-thumbnail-belajar-lua-roblox-studio-v2-social-social-social-social-social-social-social-960w.avif"
         }
       ]
     },
@@ -1667,6 +1819,44 @@
       "variants": []
     },
     {
+      "source": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "eeab2d1e25946ebe8336714662cc1e0804702c23dbf061f7f54e64e21b472e42",
+      "avif": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social.jpg",
       "sourceHash": "422525c1b964011b6dfb64832ed0b8492343872508a9eff9bdc008c45fe67fcc",
       "avif": "/unrealmind/client-server-remoteevent-roblox/01-thumbnail-client-server-remoteevent-roblox-social-social-social-social-social-social.avif",
@@ -2077,6 +2267,44 @@
         {
           "width": 960,
           "path": "/unrealmind/client-server-remoteevent-roblox/05-network-ownership-dan-server-authority-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "c091665f919a284d8f1a13e5ca1c429c80bc27ff3163a3e66e8d660a2f15ae8a",
+      "avif": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/datastore-roblox-studio/01-thumbnail-datastore-roblox-studio-social-social-social-social-social-social-social-960w.avif"
         }
       ]
     },
@@ -2495,6 +2723,44 @@
       ]
     },
     {
+      "source": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "d40fa67848cfa0e40585275ce0defecc24acc2419322ab7a4b3ca48e90313ff0",
+      "avif": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social.jpg",
       "sourceHash": "33780d3794ff5115eb4f025a02e85a3cfc3e22e7ebf07497963ad539c8a55d10",
       "avif": "/unrealmind/git-lfs-game-dev/01-thumbnail-git-lfs-game-dev-social-social-social-social-social-social.avif",
@@ -2905,6 +3171,44 @@
         {
           "width": 960,
           "path": "/unrealmind/git-lfs-game-dev/05-perbandingan-kuota-hosting-git-lfs-2026-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "11cde2dbd8bb919bde5fa2321d1c5be99bbdcff2859c46a43cb352b75dfbc73f",
+      "avif": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/http-security-headers/01-thumbnail-http-security-headers-social-social-social-social-social-social-social-960w.avif"
         }
       ]
     },
@@ -3323,6 +3627,44 @@
       ]
     },
     {
+      "source": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "fdc5d39a910332406ca71b5492468a03df45b1db9513fed59503c6602f2fe5a0",
+      "avif": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social-social-960w.avif"
+        }
+      ]
+    },
+    {
       "source": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social.jpg",
       "sourceHash": "bf0ecfd5cf62e8c7c1d1823d976cfa1e08d6d1d4ae03128c6f36ef032e7d1c48",
       "avif": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-thumbnail-v2-social-social-social-social-social-social.avif",
@@ -3659,6 +4001,44 @@
         {
           "width": 960,
           "path": "/unrealmind/optimasi-map-roblox/roblox-optimasi-map-uji-performa-v2-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "97499473aa9f700ba634fd73d9dff9a2ef5f3c3afeceefac9cccb9b269e38d32",
+      "avif": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/perbedaan-domain-dan-hosting/01-thumbnail-domain-hosting-social-social-social-social-social-social-social-960w.avif"
         }
       ]
     },
@@ -8735,6 +9115,2376 @@
         {
           "width": 960,
           "path": "/unrealmind/roblox-studio-basics-1/playtest-karakter-baseplate-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger.webp",
+      "sourceHash": "5782b3a6342f068b489395f80b9a71b52cf7f0eb3e8065b282d5d2950f092ea0",
+      "avif": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-1/01-arsitektur-stack-blogger-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml.webp",
+      "sourceHash": "4d10e17de56e8b42a2cd274e12385f690313291c6fbf35a6d7ca0b1c8af38257",
+      "avif": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-1/02-vscode-workspace-xml-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1.webp",
+      "sourceHash": "cd0ef3c80b033c74221f1499f736dd8ba95203499e5eeb3cd2eca526ed743f7b",
+      "avif": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-1/03-hasil-render-startermind-v1-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3.webp",
+      "sourceHash": "9ea16b5cbc1e557db589215238c15b286d3ba5c3e5488a1d2e964c716a354a5d",
+      "avif": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-1/04-perbandingan-xml-v1-vs-v3-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger.webp",
+      "sourceHash": "5dbeb1effb0934d131b8ecaa5a06d46ad70866ba251e10c905832f849e48fc89",
+      "avif": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-1/05-solusi-error-xml-blogger-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-1/hero.webp",
+      "sourceHash": "a426b2292098f07e7c2ea4362162f7eca75bfee66a74cfd2980ff72256616b1b",
+      "avif": "/unrealmind/tema-blogger-1/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-1/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-1/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-1/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-1/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-1/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-1/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-1/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop.webp",
+      "sourceHash": "f9e26ba3c9f87dc8bd445c6abd3c30160558652c296e5b211eaba3ca51f3eff3",
+      "avif": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-10/01-render-sidebar-sticky-desktop-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile.webp",
+      "sourceHash": "7826ac32700f74756585e6376684e5346acc8a1642566524c180a247c506b9f3",
+      "avif": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-10/02-render-sidebar-adaptif-mobile-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark.webp",
+      "sourceHash": "dd261d5320b6e34963a1b50f0097db2661b37ee145d481a9bfc79a6cd645eb76",
+      "avif": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-10/03-render-footer-multikolom-dark-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky.webp",
+      "sourceHash": "bcb63b8aa2771a5765f631da40f43d3ee1d51a4ab4e5e26ad5b6258e3e74cac2",
+      "avif": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-10/04-jebakan-overflow-hidden-sticky-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label.webp",
+      "sourceHash": "3f14bc51bc6027683cfd60799bc08a575ebac707eddad497e0c6a2196a8ee4f0",
+      "avif": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-10/05-anatomi-markup-popular-dan-label-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-10/hero.webp",
+      "sourceHash": "dfe4b49324c3a8c17e7defecd17979ec69dff695d409d5947ef4b98a03de5670",
+      "avif": "/unrealmind/tema-blogger-10/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-10/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-10/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-10/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-10/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-10/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-10/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-10/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger.webp",
+      "sourceHash": "c54324c3338f62d0f8005e63ecb42bdc691f2dd688beda5c102b8d0c7c4c85b2",
+      "avif": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-2/01-peta-dataview-blogger-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle.webp",
+      "sourceHash": "7d21007ae2cfff671389256b459daca113d5955ecda8d7c45093dba9da0ce65e",
+      "avif": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-2/02-head-bersih-tanpa-bundle-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post.webp",
+      "sourceHash": "a82e882e3c7f327fc7c01d0c18ee02f47bd152b2bd5fe276f1dd51ca2b4144ad",
+      "avif": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-2/03-render-homepage-vs-post-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-2/04-render-halaman-404-error.webp",
+      "sourceHash": "4388be2504d9329f177295ca8eff433307bd85fd26f3bea5a1a75ed41857577e",
+      "avif": "/unrealmind/tema-blogger-2/04-render-halaman-404-error.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-2/04-render-halaman-404-error-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-2/04-render-halaman-404-error-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-2/04-render-halaman-404-error-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-2/04-render-halaman-404-error-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-2/04-render-halaman-404-error-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-2/04-render-halaman-404-error-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-2/04-render-halaman-404-error-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested.webp",
+      "sourceHash": "d27fca8d8299d5a2af9904a14b09866eead378b72c5ca3a102a5e1d559bae21f",
+      "avif": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-2/05-bswitch-vs-bif-nested-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-2/hero.webp",
+      "sourceHash": "1b8d6bc80cf55fd93065b3dce5ca967959629503ccde908c66550ed5a010d24a",
+      "avif": "/unrealmind/tema-blogger-2/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-2/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-2/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-2/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-2/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-2/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-2/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-2/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable.webp",
+      "sourceHash": "013f9cc63b830c3cdf883a7678243a52f7d0086c1c09e1047e965c44c9ab85a5",
+      "avif": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-3/01-hierarki-section-widget-includable-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular.webp",
+      "sourceHash": "2d165b8240834b332736ea53f0ddd6f98cbdf1ed6d4c01c6185be16659c9548a",
+      "avif": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-3/02-defaultmarkups-modular-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind.webp",
+      "sourceHash": "af5de055b132562b94ecb469a5715d80e7248a2846a544a9f782b7baa03aeacd",
+      "avif": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-3/03-render-loop-posts-startermind-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval.webp",
+      "sourceHash": "602aab9c36948ae439535a314adbce349f93594adc23274b1fce35c7571df1f5",
+      "avif": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-3/04-atribut-expr-dan-beval-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-3/05-debug-widget-devtools.webp",
+      "sourceHash": "1245f8931f0c4b74f3aa184601dd0abeda65f5df33e7afd116c42b5b9f7c2f3e",
+      "avif": "/unrealmind/tema-blogger-3/05-debug-widget-devtools.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-3/05-debug-widget-devtools-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-3/05-debug-widget-devtools-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-3/05-debug-widget-devtools-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-3/05-debug-widget-devtools-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-3/05-debug-widget-devtools-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-3/05-debug-widget-devtools-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-3/05-debug-widget-devtools-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-3/hero.webp",
+      "sourceHash": "9c51e4977e9617b3adead916e8d72bd8c0d86b351cd138de12f9e90d2d912953",
+      "avif": "/unrealmind/tema-blogger-3/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-3/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-3/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-3/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-3/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-3/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-3/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-3/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin.webp",
+      "sourceHash": "6d90404142e6e239ae55467cd55f5ef7d402b35501e3754253c98b447419b504",
+      "avif": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-4/01-sebelum-sesudah-layout-admin-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-4/02-anatomi-template-skin.webp",
+      "sourceHash": "f0012d1ebd7d7e43b560f0d41d402d7fb09fcbf643b81875802cb6ca06e873fe",
+      "avif": "/unrealmind/tema-blogger-4/02-anatomi-template-skin.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-4/02-anatomi-template-skin-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-4/02-anatomi-template-skin-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-4/02-anatomi-template-skin-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-4/02-anatomi-template-skin-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-4/02-anatomi-template-skin-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-4/02-anatomi-template-skin-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-4/02-anatomi-template-skin-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live.webp",
+      "sourceHash": "450014a53fc857a8a6c70646a99133ef864667f32484caaa93065c19f37ca1e4",
+      "avif": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-4/03-theme-designer-variable-live-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars.webp",
+      "sourceHash": "869d09d51e0d74239396b21db9e394cf618bbeb4b2e5e16892379e90e86ae390",
+      "avif": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-4/04-mapping-variable-ke-css-vars-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-4/05-proteksi-locked-section.webp",
+      "sourceHash": "052c2ca4be773bf9ca37370d5f79deef71fb01369c39dacca85d0e337296949a",
+      "avif": "/unrealmind/tema-blogger-4/05-proteksi-locked-section.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-4/05-proteksi-locked-section-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-4/05-proteksi-locked-section-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-4/05-proteksi-locked-section-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-4/05-proteksi-locked-section-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-4/05-proteksi-locked-section-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-4/05-proteksi-locked-section-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-4/05-proteksi-locked-section-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-4/hero.webp",
+      "sourceHash": "752645f569e0e67b2ffad19e27051ca897f80fe4e25e09cddfb29ad787428943",
+      "avif": "/unrealmind/tema-blogger-4/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-4/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-4/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-4/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-4/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-4/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-4/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-4/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind.webp",
+      "sourceHash": "677023ef4a2c148daa79f17582edcc12062ed77fa9ee2b701568371ee3370013",
+      "avif": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-5/01-perbandingan-light-vs-dark-startermind-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort.webp",
+      "sourceHash": "260b58c240f60bc69c83dce6415035e33b17af101597cd73c2f81bcefe9cd16f",
+      "avif": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-5/02-kontras-wcag-eye-comfort-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css.webp",
+      "sourceHash": "5832480dbf9e5426659ea666cbf967f7864feaf70d9819f2a6a9bbf239212f8d",
+      "avif": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-5/03-token-warna-semantic-css-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc.webp",
+      "sourceHash": "bb7b54f939464b685f4978291a378c79c8fe150f392138281446d65058a432b5",
+      "avif": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-5/04-timeline-fouc-vs-anti-fouc-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile.webp",
+      "sourceHash": "e39461b65d791a2434235ff6c236bddb28e152549e9d58bc4b53044d0d3f38ac",
+      "avif": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-5/05-render-dark-mode-mobile-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme.webp",
+      "sourceHash": "f466dfddf3dd2fbb0d8aca80cd370cd7fc9c98cc7b0fc589bc062367794ddb7d",
+      "avif": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-5/06-devtools-prefers-color-scheme-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-5/hero.webp",
+      "sourceHash": "4e1e5a213436d4d911b9bde1076278ccbf1b89ab5360f3e8fb349931736f6b96",
+      "avif": "/unrealmind/tema-blogger-5/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-5/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-5/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-5/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-5/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-5/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-5/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-5/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom.webp",
+      "sourceHash": "89866f13b0dcb029a64d6186ab79755607fa3dc7d56e9837ef893c18273905fa",
+      "avif": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-6/01-render-desktop-3kolom-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile.webp",
+      "sourceHash": "0b4cbcb22fe8aaa0a615f0f79169bd9d21387f6952a9fad4f22beeaf4cb78c49",
+      "avif": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-6/02-render-tablet-dan-mobile-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi.webp",
+      "sourceHash": "abd3134a7c6c65985af644d9302effeab13944523d4b50b8e5a0f40ef4823749",
+      "avif": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-6/03-skala-spasi-dan-clamp-tipografi-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow.webp",
+      "sourceHash": "af692ebad99b982d6ff150d9b517154251178462cc5b90385e63d25c16027977",
+      "avif": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-6/04-fix-minmax-horizontal-overflow-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap.webp",
+      "sourceHash": "9349eb1a8b51b16b066c408a22ab4d45115e97a388b566e7289aa59ea0855091",
+      "avif": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-6/05-perbandingan-css-grid-vs-bootstrap-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-6/hero.webp",
+      "sourceHash": "7c2cd097b23c0055ff4480c51e0013272d264e476c76e65287b32cd30f3629f9",
+      "avif": "/unrealmind/tema-blogger-6/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-6/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-6/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-6/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-6/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-6/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-6/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-6/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-7/01-render-header-sticky-light.webp",
+      "sourceHash": "5135a1cff38a4e3751382bdbdc47e9e13e4e9087137aa0ecf77208ab498efff9",
+      "avif": "/unrealmind/tema-blogger-7/01-render-header-sticky-light.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-7/01-render-header-sticky-light-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-7/01-render-header-sticky-light-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-7/01-render-header-sticky-light-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-7/01-render-header-sticky-light-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-7/01-render-header-sticky-light-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-7/01-render-header-sticky-light-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-7/01-render-header-sticky-light-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark.webp",
+      "sourceHash": "19ff7eb37f93662a3ed0108b4e36ddc72047c08ac2bce35cc3166c1a2760ccf6",
+      "avif": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-7/02-render-header-sticky-dark-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post.webp",
+      "sourceHash": "4f62be0231317ab1a38120aa7183891e7c471f16d54d3eccd5b0f86f7a2d7674",
+      "avif": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-7/03-aturan-h1-beranda-vs-post-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel.webp",
+      "sourceHash": "d8fb7c5c8e569c2b3154e03ddefb455fc738c3d33ed7d0bd2a6b9651cbf9c603",
+      "avif": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-7/04-anatomi-dropdown-aksesibel-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls.webp",
+      "sourceHash": "68696c046b3b4b87ddba73eef1345afef5019bfaae2e9ddeab55764d02ef55c9",
+      "avif": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-7/05-logo-svg-vs-png-cls-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-7/hero.webp",
+      "sourceHash": "423e502e3039c366856993748bad070098052ad215d5e564d01733cd4d7f8d2c",
+      "avif": "/unrealmind/tema-blogger-7/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-7/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-7/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-7/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-7/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-7/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-7/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-7/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone.webp",
+      "sourceHash": "a7bf693a53ec297245ef4e1a1a3289cf9e6b6c7b9e1df3d46b41e35d2c9e29a2",
+      "avif": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone.avif",
+      "socialPreview": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone-social.jpg",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-8/01-zona-jempol-thumb-zone-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light.webp",
+      "sourceHash": "5737c274a2822e0ecf607c12c02f19d73e2d19796ccc68b566dbad16ef386704",
+      "avif": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-8/02-render-mobile-bottom-nav-light-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka.webp",
+      "sourceHash": "6dddd447b61277d7b166cdd8be9c51e624ca02f39609846af78643de7d3070bc",
+      "avif": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-8/03-render-mobile-drawer-terbuka-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark.webp",
+      "sourceHash": "01f99a218e857e2778d450c335462b255ce6d8b2d4479512ee97bd4079c64c87",
+      "avif": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-8/04-render-mobile-bottom-nav-dark-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target.webp",
+      "sourceHash": "8cf8ac65caef3b89d08b7ec5c2d182756b596a8b4eca26c067cfe35a2a7465bd",
+      "avif": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-8/05-safe-area-dan-tap-target-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer.webp",
+      "sourceHash": "9180f7ef2b8fa9511e25d6ca8ce8ac042440dab2d7e058306391c45445c39dca",
+      "avif": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-8/06-siklus-aksesibilitas-drawer-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-8/hero.webp",
+      "sourceHash": "296d928090e0fc5814b10d350429f3b1403092751597ede3d9762de1905ceff1",
+      "avif": "/unrealmind/tema-blogger-8/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-8/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-8/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-8/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-8/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-8/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-8/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-8/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-9/01-render-live-search-hasil.webp",
+      "sourceHash": "17342df71d66c37a64a3055ec06d70dfef829298d72799d133f4808517c4f48b",
+      "avif": "/unrealmind/tema-blogger-9/01-render-live-search-hasil.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-9/01-render-live-search-hasil-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-9/01-render-live-search-hasil-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-9/01-render-live-search-hasil-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-9/01-render-live-search-hasil-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-9/01-render-live-search-hasil-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-9/01-render-live-search-hasil-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-9/01-render-live-search-hasil-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-9/02-render-live-search-mobile.webp",
+      "sourceHash": "43ace5fda9505fe60ae21cec34cadf6c3f3cc89afb224fa11022e205eb6a9255",
+      "avif": "/unrealmind/tema-blogger-9/02-render-live-search-mobile.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-9/02-render-live-search-mobile-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-9/02-render-live-search-mobile-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-9/02-render-live-search-mobile-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-9/02-render-live-search-mobile-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-9/02-render-live-search-mobile-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-9/02-render-live-search-mobile-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-9/02-render-live-search-mobile-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading.webp",
+      "sourceHash": "a3786bac4567c79b86dac64dc385a21bbb15dc5a4f444f9bcae11fd62d56b39f",
+      "avif": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-9/03-render-search-empty-dan-loading-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce.webp",
+      "sourceHash": "afcdff7748ac4a16626e5ba297964f401f54e3f7ed7d4127d1b3787faef68250",
+      "avif": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-9/04-alur-json-feed-debounce-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian.webp",
+      "sourceHash": "2364e5be4c14822ba8149d8c3c5f3f6026f33283925ae4db93ae3e2558b29d96",
+      "avif": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-9/05-sanitasi-xss-pencarian-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger.webp",
+      "sourceHash": "8fc6db2a8c40f67ae6f1cb18d2a810d0f68c153266f6b4dd168ac576a09bd85a",
+      "avif": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger.avif",
+      "width": 1200,
+      "height": 675,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-9/06-ux-halaman-hasil-search-blogger-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tema-blogger-9/hero.webp",
+      "sourceHash": "e46e8d1b2d7a833ec201170879b422bc1325a0306a0c700a3f85a0d7b7e71d04",
+      "avif": "/unrealmind/tema-blogger-9/hero.avif",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tema-blogger-9/hero-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tema-blogger-9/hero-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tema-blogger-9/hero-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tema-blogger-9/hero-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tema-blogger-9/hero-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tema-blogger-9/hero-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tema-blogger-9/hero-960w.avif"
+        }
+      ]
+    },
+    {
+      "source": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social.jpg",
+      "sourceHash": "3cf493633dd144f9cd2c426f50ed6591dca3436ce00411c1d9a9c378229fb722",
+      "avif": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social.avif",
+      "socialPreview": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social-social.jpg",
+      "width": 1200,
+      "height": 630,
+      "variants": [
+        {
+          "width": 160,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social-160w.avif"
+        },
+        {
+          "width": 240,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social-240w.avif"
+        },
+        {
+          "width": 336,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social-336w.avif"
+        },
+        {
+          "width": 480,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social-480w.avif"
+        },
+        {
+          "width": 600,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social-600w.avif"
+        },
+        {
+          "width": 720,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social-720w.avif"
+        },
+        {
+          "width": 960,
+          "path": "/unrealmind/tools-game-dev/01-thumbnail-tools-game-dev-v2-social-social-social-social-social-social-social-960w.avif"
         }
       ]
     },
